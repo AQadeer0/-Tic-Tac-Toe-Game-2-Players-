@@ -24,7 +24,7 @@ Python 3.x
 
 Clone the repository:
 
-git clone https://github.com/qadir1991/Tic-Tac-Toe-Game-2-Player---Python-.git
+git clone https://github.com/AQadeer0/-Tic-Tac-Toe-Game-2-Players-.git
 
 Go to the project folder:
 
